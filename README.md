@@ -8,6 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/v/release/Joowonoil/SessionPouch?label=Latest%20release&amp;color=orange" alt="Latest release">
+  <img src="https://img.shields.io/github/downloads/Joowonoil/SessionPouch/total?label=GitHub%20Downloads&amp;color=green" alt="GitHub Downloads">
   <img src="https://img.shields.io/badge/Price-Free-green" alt="Free">
   <img src="https://img.shields.io/badge/macOS-13%2B-blue" alt="macOS 13+">
   <img src="https://img.shields.io/badge/Architecture-Apple%20Silicon-purple" alt="Apple Silicon">
