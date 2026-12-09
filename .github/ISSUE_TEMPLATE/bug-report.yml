@@ -1,0 +1,59 @@
+name: Bug report
+description: Report a problem with Session Pouch
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Remove personal paths, hostnames, session titles and conversation text from any excerpts or screenshots.
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Session Pouch version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: destination
+    attributes:
+      label: Backup destination
+      options:
+        - Folder on this Mac
+        - External or shared disk
+        - SSH server or NAS
+        - Not yet configured
+    validations:
+      required: true
+  - type: dropdown
+    id: tools
+    attributes:
+      label: Enabled tools
+      multiple: true
+      options:
+        - Claude Code
+        - Codex
+        - Antigravity CLI
+        - None
+    validations:
+      required: true
+  - type: textarea
+    id: symptoms
+    attributes:
+      label: What happened?
+      description: Include the steps leading up to the problem, what you expected and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log excerpt
+      description: "Copy only the lines around the problem from ~/Library/Application Support/Session Pouch/Logs/app.log. Remove paths, hostnames and private session data before posting."
+      render: text

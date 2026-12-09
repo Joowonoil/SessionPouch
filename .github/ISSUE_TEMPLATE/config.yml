@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Session Pouch website
+    url: https://ramterstudio.com/session-pouch/
+    about: Read about backups, restore options and system requirements.
+  - name: Private feedback
+    url: mailto:contact@ramterstudio.com
+    about: Email RamterStudio if you need to discuss private details.
