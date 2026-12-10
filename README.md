@@ -20,6 +20,8 @@
 
 <p align="center"><img src="assets/screenshots/hero.webp" width="490" alt="The menu bar and Session Pouch showing a backup to the example garden-nas server"></p>
 
+<p align="center"><img src="assets/screenshots/promo.jpg" width="900" alt="Session Pouch: keep your Claude Code chats past 30 days"></p>
+
 ## Installation
 
 1. Download [SessionPouch.dmg](https://github.com/Joowonoil/SessionPouch/releases/latest/download/SessionPouch.dmg) and open it.
